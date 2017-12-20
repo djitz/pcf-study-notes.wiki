@@ -2,7 +2,7 @@
 
 • [Platform-Operator-Benevolence](https://github.com/djitz/pcf-study-notes/wiki/Platform-Operator-Benevolence) (4%)
 
-• Pivotal-Cloud-Foundry-Intro (10%)
+• [Pivotal-Cloud-Foundry-Intro](https://github.com/djitz/pcf-study-notes/wiki/pivotal-cloud-foundry-intro) (10%)
 
 • Logging-Scale-HA-Part1 (12%)
 
