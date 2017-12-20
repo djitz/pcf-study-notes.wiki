@@ -1,6 +1,6 @@
 ## Welcome to the pivotal cloud foundry developer prep wiki!
 
-• [Platform-Operator-Benevolence](https://github.com/suryaval/pivotal-cloud-foundry-developer-prep/wiki/Platform-Operator-Benevolence) (4%)
+• [Platform-Operator-Benevolence](https://github.com/djitz/pcf-study-notes/wiki/Platform-Operator-Benevolence) (4%)
 
 • Pivotal-Cloud-Foundry-Intro (10%)
 
